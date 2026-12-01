@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: studio-pdf-by-ardiggs
+    runtime: docker
+    plan: free
+    envVars:
+      - key: STUDIOPDF_CLOUD
+        value: "1"
+      - key: STUDIOPDF_NO_BROWSER
+        value: "1"
